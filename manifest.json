@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "GSoC Org Diff",
+  "version": "1.0",
+  "description": "Find new GSoC 2026 orgs compared to 2025",
+  "permissions": ["activeTab"],
+  "host_permissions": [
+    "https://summerofcode.withgoogle.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
